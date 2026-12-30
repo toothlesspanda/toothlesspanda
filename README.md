@@ -24,7 +24,7 @@ Here are some ideas to get you started:
        <code> 💻 Software Engineer, 2026 - present @riskified </code>
         <br>
         <span style="color: red;"> Previously: </span><br>
-        <code> 💻 Engineering Manager, 4y @websummit </code>
+        <span><code>>/ Engineering Manager, 4y @websummit </code><span><br>
         <span> <code>>/ Software Engineer, 3y @talkdesk </code></span><br>
         <span> <code>>/ Consultante, 2y @nttdata </code></span><br>
         <span> <code>>/ Junior Researcher, 2.5y @fcul </code></span>
