@@ -103,10 +103,7 @@ Here are some ideas to get you started:
 
 [![GitHub stats](https://github-stats-extended.vercel.app/api?username=toothlesspanda&show_icons=true&theme=gruvbox&bg_color=00000000)](https://github.com/toothlesspanda/github-readme-stats).
 
- [![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=70f2238a-c5a1-408d-9846-1bb055c4dc39)](https://wakatime.com/@70f2238a-c5a1-408d-9846-1bb055c4dc39)
-
 [![An image of @toothlesspanda's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/toothlesspanda)](https://holopin.io/@toothlesspanda)
-
 
 
 ## Publications
