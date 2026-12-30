@@ -21,9 +21,10 @@ Here are some ideas to get you started:
       <tr>
        <th>Job</th>
        <td colspan="1" style="padding:5px;background-color:black;color:white;font-size:150%;text-align:center;"> 
-       <code> 💻 Engineering Manager, 2022 - present @websummit </code>
+       <code> 💻 Software Engineer, 2026 - present @riskified </code>
         <br>
         <span style="color: red;"> Previously: </span><br>
+        <code> 💻 Engineering Manager, 4y @websummit </code>
         <span> <code>>/ Software Engineer, 3y @talkdesk </code></span><br>
         <span> <code>>/ Consultante, 2y @nttdata </code></span><br>
         <span> <code>>/ Junior Researcher, 2.5y @fcul </code></span>
