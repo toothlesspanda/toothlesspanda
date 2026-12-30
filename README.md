@@ -99,9 +99,12 @@ Here are some ideas to get you started:
 ![Turbo_Rails](https://img.shields.io/badge/turbo_rails-%23FF0000.svg?style=for-the-badge&logo=tutbo_rails&logoColor=white) 
 
 ### Stats
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=toothlesspanda&hide=java,prolog,php,html,css,makefile,shell&show_icons=true&theme=gruvbox&bg_color=00000000)     
-
-[![GitHub stats](https://github-stats-extended.vercel.app/api?username=toothlesspanda&show_icons=true&theme=gruvbox&bg_color=00000000)](https://github.com/toothlesspanda/github-readme-stats).
+<p>
+  <a href="https://github.com/toothlesspanda/github-readme-stats">
+    <img height="180" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=toothlesspanda&show_icons=true&theme=gruvbox&bg_color=00000000" />
+  </a>
+  <img height="180" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=toothlesspanda&hide=java,prolog,php,html,css,makefile,shell&layout=compact&theme=gruvbox&bg_color=00000000" />
+</p>
 
 [![An image of @toothlesspanda's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/toothlesspanda)](https://holopin.io/@toothlesspanda)
 
